@@ -1,0 +1,36 @@
+# --- Backend framework (Step 6) ---
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12   # required by FastAPI to handle file uploads (UploadFile)
+
+# --- Document parsing (Step 2) ---
+docling>=2.100.0
+
+# --- Job offer URL fetching (Step 1, optional bonus feature) ---
+requests==2.32.3
+beautifulsoup4==4.12.3
+
+# --- NLP extraction (Step 3) ---
+spacy==3.8.2
+# after installing, also run: python -m spacy download en_core_web_sm
+
+# --- Scoring engine (Step 4) ---
+scikit-learn==1.5.2
+numpy==1.26.4
+
+# --- LLM reasoning layer (Step 5) ---
+# anthropic not used — using local Ollama instead, see llm_feedback.py
+
+# --- Database layer (Step 7) ---
+sqlalchemy==2.0.35
+pymysql==1.1.1               # MySQL driver
+cryptography==43.0.1          # required by pymysql for modern MySQL auth plugins
+
+# --- Auth ---
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+bcrypt==4.0.1                  # pinned: bcrypt>=4.1 breaks passlib 1.7.4's version check
+email-validator==2.2.0        # required by pydantic's EmailStr
+
+# --- Environment variable loading ---
+python-dotenv==1.0.1

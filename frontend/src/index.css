@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  min-height: 100%;
+}
+
+body {
+  font-family: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color: #e6f2ff;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 900px 500px at 15% 0%, rgba(30,90,230,0.35), transparent 60%),
+    radial-gradient(ellipse 900px 500px at 90% 15%, rgba(20,110,240,0.25), transparent 55%),
+    radial-gradient(ellipse 900px 600px at 50% 100%, rgba(20,110,240,0.2), transparent 60%),
+    #020510;
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: "Archivo Black", Impact, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+/* Dashed label box like "How It Work......" in the reference, blue-tinted */
+.dashed-box {
+  border: 1px dashed rgba(150, 195, 255, 0.4);
+}
+
+/* Frosted glass panel used for every card / section on the page */
+.glass-panel {
+  background: linear-gradient(160deg, rgba(30, 80, 190, 0.22), rgba(5, 10, 25, 0.55));
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(150, 195, 255, 0.18);
+  box-shadow: 0 0 40px rgba(50, 130, 235, 0.12), inset 0 0 60px rgba(50, 130, 235, 0.04);
+}
+
+/* Small glass badge, used behind dashed-box labels */
+.glass-badge {
+  background: rgba(150, 195, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Primary call-to-action: blue gradient with a soft glow, like the reference "Login" button */
+.btn-glow {
+  background: linear-gradient(90deg, #1c6fe0, #43aef0);
+  border: 1px solid rgba(170, 220, 255, 0.5);
+  box-shadow: 0 0 24px rgba(30, 150, 240, 0.35);
+  transition: filter 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-glow:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0 32px rgba(30, 150, 240, 0.5);
+}
+.btn-glow:disabled {
+  filter: grayscale(0.3) brightness(0.8);
+}
+
+/* Secondary / outline button on the glass surfaces */
+.btn-outline-glow {
+  border: 1px solid rgba(150, 195, 255, 0.5);
+  color: #e6f2ff;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn-outline-glow:hover {
+  background: rgba(150, 195, 255, 0.12);
+  border-color: rgba(180, 220, 255, 0.8);
+}
+
+/* Hide default number input spinners / keep sharp inputs consistent */
+textarea:focus,
+input:focus {
+  outline: none;
+  border-color: rgba(140, 200, 255, 0.7) !important;
+  box-shadow: 0 0 0 3px rgba(60, 150, 255, 0.18);
+}
+
